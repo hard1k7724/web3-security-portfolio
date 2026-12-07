@@ -25,14 +25,16 @@ Started getting into Web3 security at the **end of 2024**, and still continously
 |--------|---------|---------|
 | Merkl | Code4rena | #1 |
 | Intuition | Code4rena | #2 |
+| Limit Order | Sherlock private Audit Engine engagement | #6 |
+| Revert v4lend | Cantina |  |
+| Centrifuge | Public Sherlock Audit Engine engagement |  |
 | Aerodrome | Public Sherlock Audit Engine engagement | #10 with $1200 USDC in winnings |
+| Recall | Code4rena| #9 |
 | Arcadia | Public Sherlock Audit Engine engagement |  |
 | Uniswap (November) | Sherlock private Audit Engine engagement | Private/closed communication |
 | Uniswap (October) | Sherlock private Audit Engine engagement | Private/Closed communication |
 | Kamino MetaVault(Solana) | Sherlock private Audit Engine engagement | Private/close communication |
-| Limit Order | Sherlock private Audit Engine engagement | Private/closed communication |
 | Polygon Heimdall-v2 | Sherlock private Audit Engine engagement | Private/closed communication |
-| Recall | Code4rena| #9 |
 | SpecSiege | CodeSpect | #8 |
 | Chainlink Rewards | Code4rena | #7 | 
 | SummerFi Governance | Sherlock | #7 | 
